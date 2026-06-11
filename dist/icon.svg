@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Dark green rounded background -->
+  <rect width="512" height="512" rx="96" fill="#1a3a1a"/>
+
+  <!-- Baseball (white circle) -->
+  <circle cx="256" cy="256" r="168" fill="#f8f8f4"/>
+
+  <!-- Left seam arc -->
+  <path d="M 192 134 C 152 176 148 336 192 378" fill="none" stroke="#c0392b" stroke-width="10" stroke-linecap="round"/>
+  <!-- Right seam arc -->
+  <path d="M 320 134 C 360 176 364 336 320 378" fill="none" stroke="#c0392b" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Left stitch marks (6 pairs) -->
+  <line x1="192" y1="158" x2="214" y2="163" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="183" y1="188" x2="207" y2="197" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="178" y1="220" x2="202" y2="220" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="178" y1="256" x2="202" y2="256" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="183" y1="292" x2="207" y2="283" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="192" y1="322" x2="214" y2="317" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Right stitch marks (6 pairs) -->
+  <line x1="320" y1="158" x2="298" y2="163" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="329" y1="188" x2="305" y2="197" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="334" y1="220" x2="310" y2="220" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="334" y1="256" x2="310" y2="256" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="329" y1="292" x2="305" y2="283" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="320" y1="322" x2="298" y2="317" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+</svg>
