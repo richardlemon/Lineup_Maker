@@ -46,7 +46,7 @@ export default function BattingTab({ players, lineups, battingOrder, onSetBattin
 
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 6 } }),
-    useSensor(TouchSensor, { activationConstraint: { delay: 150, tolerance: 8 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 8, tolerance: 5 } }),
   );
 
   function getPlayer(id: string) {

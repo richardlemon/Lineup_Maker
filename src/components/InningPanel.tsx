@@ -35,7 +35,7 @@ export default function InningPanel({ inningIdx, lineup, players, playingTime, o
 
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 6 } }),
-    useSensor(TouchSensor, { activationConstraint: { delay: 150, tolerance: 8 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 8, tolerance: 5 } }),
   );
 
   function getPlayerById(id: string) {
@@ -173,6 +173,7 @@ function PositionSlot({
   return (
     <div
       ref={setNodeRef}
+      style={{ touchAction: 'none' }}
       className={`relative min-h-[58px] flex flex-col items-center justify-center p-1 transition-colors ${
         isOver ? 'bg-green-700' : 'bg-field-mid hover:bg-field-light'
       }`}
@@ -197,7 +198,7 @@ function DraggablePlayer({ id, name }: { id: string; name: string }) {
       ref={setNodeRef}
       {...listeners}
       {...attributes}
-      style={{ transform: CSS.Translate.toString(transform) }}
+      style={{ transform: CSS.Translate.toString(transform), touchAction: 'none' }}
       className={`text-[11px] font-semibold text-green-100 bg-green-800 hover:bg-green-700 active:bg-green-600 rounded px-1.5 py-0.5 cursor-grab active:cursor-grabbing text-center max-w-full truncate no-select transition-opacity ${
         isDragging ? 'opacity-0' : 'opacity-100'
       }`}
@@ -223,6 +224,7 @@ function Bench({
   return (
     <div
       ref={setNodeRef}
+      style={{ touchAction: 'none' }}
       className={`px-3 py-2 border-t border-field-darkest transition-colors min-h-[44px] ${
         isOver ? 'bg-green-900' : 'bg-field-base'
       }`}
